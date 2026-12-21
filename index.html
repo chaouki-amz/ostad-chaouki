@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأستاذ شوقي</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f3f5fa;
+            color: #172b4d;
+        }
+
+        header {
+            background: #102b50;
+            color: white;
+            text-align: center;
+            padding: 40px 15px;
+        }
+
+        header h1 {
+            color: #e9bd66;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 22px;
+            padding: 30px 25px;
+            text-align: center;
+            box-shadow: 0 8px 30px #102b5015;
+            border: 1px solid #e8eaf0;
+        }
+
+        .photo {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #d6aa52;
+            box-shadow: 0 4px 15px #00000025;
+        }
+
+        .info {
+            text-align: right;
+            margin-top: 25px;
+        }
+
+        .info p {
+            background: #f3f5fa;
+            padding: 16px;
+            border-radius: 12px;
+            margin: 12px 0;
+            border-right: 4px solid #d6aa52;
+        }
+
+        .contact {
+            display: inline-block;
+            background: #176b48;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .contact:hover {
+            background: #105638;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            .container {
+                padding: 12px;
+            }
+
+            .card {
+                padding: 22px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>الأستاذ شوقي</h1>
+    <p>مرحباً بكم في فضاء الأستاذ شوقي</p>
+</header>
+
+<div class="container">
+    <div class="card">
+
+        <img src="teacher.jpg"
+             alt="صورة الأستاذ"
+             class="photo">
+
+        <h2>الأستاذ شوقي</h2>
+        <p>مرحباً بكم، هنا تجدون معلومات الدراسة والتواصل.</p>
+
+        <div class="info">
+            <p>📚 المادة: سيتم تحديدها</p>
+            <p>📍 مكان التدريس: سيتم تحديده</p>
+            <p>🕒 التوقيت: سيتم تحديده</p>
+            <p>🏫 الجمعية: سيتم تحديدها</p>
+            <p>📞 الهاتف: سيتم تحديده</p>
+        </div>
+
+        <a href="#" class="contact">
+            التواصل مع الأستاذ
+        </a>
+
+    </div>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © الأستاذ شوقي
+</footer>
+
+</body>
+</html>
